@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library Loop – Upcoming Events</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-text">Library Loop</span>
+    </div>
+
+    <nav class="main-nav">
+      <a href="#" class="nav-link">Browse Workshops</a>
+      <a href="#" class="nav-link nav-link-active">Upcoming Events</a>
+      <a href="#" class="nav-link">Community Spotlights</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <h1 class="page-title">Upcoming Events</h1>
+      <p class="page-subtitle">
+        Here you’ll find upcoming events either organized by the library staff
+        or local community organizations. We’ll love to see you!
+      </p>
+    </section>
+
+    <section class="events-section">
+      <h2 class="section-title">This month’s events</h2>
+
+      <!-- Event 1 -->
+      <article class="event-card">
+        <img
+          class="event-image"
+          src="https://d266cn3wcwor51.cloudfront.net/hu/landing_page/article/SeniorLivingCoffee-2000x800.jpg"
+          alt=""
+        >
+        <div class="event-content">
+          <h3 class="event-title">Seniors Connect Café</h3>
+          <p class="event-description">
+            Chat with your fellow seniors in the neighborhood over some coffee and snacks!
+          </p>
+          <div class="event-actions">
+            <button type="button" class="btn btn-register">
+              <span class="btn-icon" aria-hidden="true">★</span>
+              <span>Register</span>
+            </button>
+            <button type="button" class="btn btn-bookmark">
+              <span>Bookmark</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Event 2 -->
+      <article class="event-card">
+        <img
+          class="event-image"
+          src="https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/clients/chattanooga/open_mic_c73e0d71-2559-4ff3-b5d9-339cbcf10b67.jpg"
+          alt=""
+        >
+        <div class="event-content">
+          <h3 class="event-title">Open Mic Hour</h3>
+          <p class="event-description">
+            Free for any aspiring writers, poets, and musicians!
+          </p>
+          <div class="event-actions">
+            <button type="button" class="btn btn-register">
+              <span class="btn-icon" aria-hidden="true">★</span>
+              <span>Register</span>
+            </button>
+            <button type="button" class="btn btn-bookmark">
+              <span>Bookmark</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Event 3 -->
+      <article class="event-card">
+        <img
+          class="event-image"
+          src="https://njfamily-images.s3.amazonaws.com/wp-content/uploads/2025/07/Night-Market-Lower-Street-Flag-Englewood-Night-Market-COURTESY-OF-TH-EXPERIENCES-scaled.jpg"
+          alt=""
+        >
+        <div class="event-content">
+          <h3 class="event-title">Block Party &amp; Night Market</h3>
+          <p class="event-description">
+            Yummy food, fresh drinks, and cool clothes!
+          </p>
+          <div class="event-actions">
+            <button type="button" class="btn btn-register">
+              <span class="btn-icon" aria-hidden="true">★</span>
+              <span>Register</span>
+            </button>
+            <button type="button" class="btn btn-bookmark">
+              <span>Bookmark</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- REGISTER input pop-up -->
+  <div id="register-overlay" class="overlay hidden">
+    <div class="overlay-card">
+      <h2 class="overlay-logo">Library Loop</h2>
+      <p class="overlay-text">
+        Sign up now to <span class="overlay-accent">RSVP</span> for this event!
+      </p>
+
+      <form id="register-form" class="overlay-form">
+        <label for="register-name">Enter your name</label>
+        <input id="register-name" type="text">
+
+        <label for="register-email">Enter your email address</label>
+        <input id="register-email" type="text">
+
+        <button type="submit" class="btn btn-dark">
+          Sign Up
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- BOOKMARK input pop-up -->
+  <div id="bookmark-overlay" class="overlay hidden">
+    <div class="overlay-card">
+      <h2 class="overlay-logo">Library Loop</h2>
+      <p class="overlay-text">
+        Sign up now to <span class="overlay-accent">bookmark</span> this event!
+      </p>
+
+      <form id="bookmark-form" class="overlay-form">
+        <label for="bookmark-name">Enter your name</label>
+        <input id="bookmark-name" type="text">
+
+        <label for="bookmark-email">Enter your email address</label>
+        <input id="bookmark-email" type="text">
+
+        <button type="submit" class="btn btn-dark">
+          Interested
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- REGISTER confirmation pop-up -->
+  <div id="register-confirm-overlay" class="overlay hidden">
+    <div class="overlay-card">
+      <h2 class="overlay-logo">Library Loop</h2>
+      <h3 class="overlay-heading">RESERVATION CONFIRMED</h3>
+      <p class="overlay-text">
+        Your event was successfully registered.
+      </p>
+      <button type="button" id="register-back" class="btn btn-dark">
+        Back
+      </button>
+    </div>
+  </div>
+
+  <!-- BOOKMARK confirmation pop-up -->
+  <div id="bookmark-confirm-overlay" class="overlay hidden">
+    <div class="overlay-card">
+      <h2 class="overlay-logo">Library Loop</h2>
+      <h3 class="overlay-heading">INTERESTED NOTED</h3>
+      <p class="overlay-text">
+        We’ll send reminders as the event nears.
+      </p>
+      <button type="button" id="bookmark-back" class="btn btn-dark">
+        Back
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
